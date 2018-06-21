@@ -1,0 +1,1 @@
+Para a versão 1.0 foram as criadas as funcionalidades de solicitar um número ao usuário e imprimir a sua tabulada (até 10) e solicitar um número ao usuário e imprimir seu número fatorial.
