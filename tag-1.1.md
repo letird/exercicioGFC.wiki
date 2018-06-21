@@ -1,0 +1,1 @@
+Para a versão 1.1 foi adicionada a funcionalidade de solicitar três variáveis (A, B e C) e aplique a formula de bascara.
